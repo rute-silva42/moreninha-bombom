@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Aviso</title>
+</head>
+<body style="background:black;color:red;text-align:center;font-family:Arial;">
+    <h1>⚠ VÍRUS DETECTADO ⚠</h1>
+    <p>Seu dispositivo foi comprometido.</p>
+    <p>Iniciando exclusão de arquivos em 10 segundos...</p>
+
+    <script>
+        let n = 10;
+        setInterval(() => {
+            if (n > 0) {
+                document.querySelector("p:last-of-type").innerText =
+                    `Iniciando exclusão de arquivos em ${n--} segundos...`;
+            } else {
+                document.body.innerHTML =
+                    "<h1 style='color:red'>VOCÊ CAIU EM UM VÍRUS.</h1>";
+}
+        }, 1000);
+    </script>
+</body>
+</html>
